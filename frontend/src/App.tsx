@@ -32,10 +32,13 @@ const HomePage = () => {
         </div>
         <div
           className={`overflow-hidden transition-[height] duration-300 ${
-            isBrandNavHidden ? "h-0" : "h-10"
+            isBrandNavHidden ? "mt-0" : "h-10"
           }`}
         />
-        <SearchBar onMenuScroll={setMenuScrollTop} />
+        <SearchBar
+          isBrandNavHidden={isBrandNavHidden}
+          onMenuScroll={setMenuScrollTop}
+        />
         <WelcomeBanner />
         <AtTopList />
         <GiftServices />

@@ -11,10 +11,11 @@ import type { CountryCode } from "./country"
 import { useAppContext } from "./context/Context"
 type ActiveMenu = keyof typeof navMenus | null
 type SearchBarProps = {
+  isBrandNavHidden: boolean
   onMenuScroll: (scrollTop: number) => void
 }
 
-const SearchBar = ({ onMenuScroll }: SearchBarProps) => {
+const SearchBar = ({ isBrandNavHidden, onMenuScroll }: SearchBarProps) => {
   const { selectedCountry, setSelectedCountry } = useAppContext()
   const [isOpen, setIsOpen] = useState(false)
 const [isSearchFocused, setIsSearchFocused] = useState(false);
@@ -29,7 +30,13 @@ const [isSearchFocused, setIsSearchFocused] = useState(false);
   }
 
   return (
-    <div className="sticky top-0 z-40 grid w-full grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center max-sm:hidden bg-white px-6">
+    <div className="sticky top-0 z-40 w-full bg-white max-[640px]:hidden">
+      <div
+        className={cn(
+          "grid w-full grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center px-6 transition-[padding-top] duration-300",
+          isBrandNavHidden ? "pt-5" : "pt-0"
+        )}
+      >
       <div className="flex min-w-0 items-center gap-4 max-[640px]:hidden">
       <div
         className="relative"
@@ -213,6 +220,7 @@ const [isSearchFocused, setIsSearchFocused] = useState(false);
         )}
       </div>
       
+    </div>
     </div>
   )
 }

@@ -1,4 +1,4 @@
-import { useCallback, useState } from "react"
+import { useCallback, useEffect, useState } from "react"
 import { Menu } from "lucide-react"
 import BrandSelector from "./BrandSelector"
 import type { ActiveBrand } from "./BrandSelector"
@@ -8,6 +8,16 @@ const NavBar = () => {
   const [activeBrand, setActiveBrand] = useState<ActiveBrand>("outlet")
   const [isSheetOpen, setIsSheetOpen] = useState(false)
   const closeSheet = useCallback(() => setIsSheetOpen(false), [])
+
+  useEffect(() => {
+    const desktopViewport = window.matchMedia("(min-width: 641px)")
+    const handleViewportChange = (event: MediaQueryListEvent) => {
+      if (event.matches) closeSheet()
+    }
+
+    desktopViewport.addEventListener("change", handleViewportChange)
+    return () => desktopViewport.removeEventListener("change", handleViewportChange)
+  }, [closeSheet])
 
   return (
     <>

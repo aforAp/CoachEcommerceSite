@@ -24,18 +24,18 @@ const MoreThings = () => {
             >
               More things you might like
             </h2>
-      <Carousel className="mx-auto w-[900px] max-w-6xl px-12 mt-10">
+      <Carousel className="mx-auto mt-10 w-full max-w-6xl px-12">
         <CarouselContent>
           {dummyData.map((data) => (
-            <CarouselItem className="basis-full h-[500px] mx-1 sm:basis-1/4 md:basis-1/3" key={data.id}>
-              <Card className="h-full px-0 py-0 m-0 w-full gap-0 rounded-none ring-0 border-none">
+            <CarouselItem className="h-[500px] mx-1 sm:basis-1/4" key={data.id}>
+              <Card className="h-full px-0 py-0 m-0 w-[98%] gap-0 rounded-none ring-0 border-none">
                 <CardContent className="px-0 py-0">
                   <img
                     alt={data.name}
-                    className="mb-4 h-[300px] w-full object-cover p-0 m-0"
+                    className="mb-4 h-[250px] w-full object-fit p-0 m-0"
                     src={data.image}
                   />
-                  <CardTitle className="ml-10 font-helvetica-53">{data.name}</CardTitle>
+                  <CardTitle className="ml-1 font-helvetica-53 truncate">{data.name}</CardTitle>
                   <p className="text-center mt-1 text-sm font-helvetica-33 text-neutral-700">{data.price}</p>
                 </CardContent>
                 <CardFooter className="flex align-center justify-center border-none bg-white">
@@ -45,8 +45,8 @@ const MoreThings = () => {
             </CarouselItem>
           ))}
         </CarouselContent>
-        <CarouselPrevious className="mt-32" />
-        <CarouselNext className="mt-32" />
+        <CarouselPrevious className="!left-2 mt-32" />
+        <CarouselNext className="!right-2 mt-32 border-none hover:!bg-background hover:!text-foreground" />
       </Carousel>
     </div>
   )
