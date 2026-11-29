@@ -27,7 +27,7 @@ const MoreThings = () => {
       <Carousel className="mx-auto mt-10 w-full max-w-6xl px-12">
         <CarouselContent>
           {dummyData.map((data) => (
-            <CarouselItem className="h-[500px] mx-1 sm:basis-1/4" key={data.id}>
+            <CarouselItem className="h-[380px] mx-1 sm:basis-1/4" key={data.id}>
               <Card className="h-full px-0 py-0 m-0 w-[98%] gap-0 rounded-none ring-0 border-none">
                 <CardContent className="px-0 py-0">
                   <img

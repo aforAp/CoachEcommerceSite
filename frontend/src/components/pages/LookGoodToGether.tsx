@@ -24,7 +24,7 @@ import {
 } from "lucide-react";
 import { Card, CardContent, CardFooter } from "../ui/card";
 import { cn } from "@/utils/clsx";
-import {type DialogBackdrop } from "@base-ui/react";
+
 const galleryDescription =
   "A look shared by the Coach community, with a personal take on everyday style. Explore the details, discover how this piece fits into the look, and find inspiration for carrying it your own way."
 
@@ -160,7 +160,7 @@ const LookGoodToGether = () => {
   }
 
   return (
-    <section className="flex w-full flex-col items-center px-4 py-6">
+    <section className="flex w-full flex-col items-center px-4">
       <h1 className="mt-2 text-center text-2xl font-helvetica-73">
         We look good together.
       </h1>

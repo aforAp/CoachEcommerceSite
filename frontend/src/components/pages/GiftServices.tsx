@@ -182,6 +182,7 @@ const GiftServices = () => {
 
   const renderCards = () =>
     giftServices.map(({ id, title, description,image, LinkText, href }) => (
+      <Link to={href}>
       <article
         className="flex min-h-48 w-[78vw] font-helvetica-33 text-[15px] relative max-w-80 shrink-0 flex-col items-start border border-neutral-300 bg-white md:w-auto md:max-w-none"
         data-slide-index={id - 1}
@@ -196,6 +197,7 @@ const GiftServices = () => {
        </div>
         
       </article>
+      </Link>
     ))
 
   return (

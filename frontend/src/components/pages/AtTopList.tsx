@@ -1,4 +1,5 @@
 import { cn } from "@/utils/clsx";
+import { ChevronUp } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
 const DataSet = [
     {
@@ -30,7 +31,7 @@ const AtTopList = () => {
     <div className="grid grid-cols-2 lg:gap-2 gap-1 lg:grid-cols-4">
         {DataSet.map((data, index) => (
             <Link to={data.route}>
-            <section id={index} className="h-[400px] relative">
+            <section className="h-[400px] relative">
                 <img src={data.image} alt={data.text} className="h-full w-full" />
                 <h1
                     className={cn(
@@ -47,6 +48,14 @@ const AtTopList = () => {
         ))}
       
     </div>
+        <button
+  type="button"
+  aria-label="Scroll to top"
+  onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+  className="fixed bottom-6 right-6 z-50 grid size-8 place-items-center rounded-full bg-white text-black shadow-lg"
+>
+  <ChevronUp aria-hidden="true" />
+</button>
     </div>
   )
 }
