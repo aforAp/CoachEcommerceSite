@@ -12,7 +12,7 @@ import {
 } from "@/components/ui/sheet"
 import CountryFlag from "../CountryFlag"
 import personIcon from "../../../public/personIcon.svg";
-import { useNavigate } from "react-router-dom"
+import { Link, useNavigate } from "react-router-dom"
 
 type SheetProps = {
   activeBrand: ActiveBrand
@@ -22,7 +22,7 @@ type SheetProps = {
 }
 
 const menuTabs = [
-  { key: "women", label: "Women" },
+  { key: "women", label: "Women", href: "/shop/women/view-all" },
   { key: "men", label: "Men" },
   { key: "bags", label: "Bags" },
   { key: "new", label: "New" },
@@ -112,7 +112,9 @@ const Sheet = ({
           className="relative mt-4 flex gap-5 overflow-x-auto border-b border-neutral-300"
           ref={menuNavRef}
         >
-          {menuTabs.map(({ key, label }) => (
+          {menuTabs.map(({ key, label, href }) => (
+           <Link to={href}>
+          
             <button
               aria-pressed={activeMenu === key}
               className={`w-fit shrink-0 pb-1 text-sm uppercase tracking-wide transition-colors duration-200 ${
@@ -133,6 +135,7 @@ const Sheet = ({
             >
               {label}
             </button>
+ </Link>
           ))}
           <span
             aria-hidden="true"

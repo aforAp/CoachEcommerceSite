@@ -1,17 +1,13 @@
 import { useEffect, useState } from "react"
-import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom"
+import { BrowserRouter, Navigate, Outlet, Route, Routes } from "react-router-dom"
 import NavBar from "./components/NavBar"
 import SearchBar from "./components/SearchBar"
 import CountrySelectorPage from "./components/pages/CountrySelectorPage"
-import GiftServices from "./components/pages/GiftServices"
-import WelcomeBanner from "./components/pages/WelcomeBanner"
-import AtTopList from "./components/pages/AtTopList"
 import { AppProvider } from "./components/context/Context"
-import MoreThings from "./components/pages/MoreThings"
-import WeLookTogether from "./components/pages/WeLookTogether"
-import LookGoodToGether from "./components/pages/LookGoodToGether"
 import Footer from "./components/pages/Footer"
-
+import SuperFooter from "./components/pages/SuperFooter"
+import WomenPage from "./components/productPages/WomenPage"
+import HomePages from "./components/pages/HomePage"
 const HomePage = () => {
   const [mainScrollTop, setMainScrollTop] = useState(0)
   const [menuScrollTop, setMenuScrollTop] = useState(0)
@@ -44,15 +40,9 @@ const HomePage = () => {
         isBrandNavHidden={isBrandNavHidden}
         onMenuScroll={setMenuScrollTop}
       />
-      <WelcomeBanner />
-      <AtTopList />
-      <GiftServices />
-      <MoreThings />
-      <div className="mt-10" />
-      <WeLookTogether />
-      <LookGoodToGether />
-      <div className="mt-10" />
+      <Outlet />
       <Footer />
+      <SuperFooter />
     </div>
   )
 }
@@ -61,9 +51,13 @@ const App = () => (
   <AppProvider>
     <BrowserRouter>
       <Routes>
-        <Route element={<HomePage />} path="/" />
+        <Route element={<HomePage />} path="/">
+
+        <Route element={<HomePages />} index />
         <Route element={<CountrySelectorPage />} path="/country-selector" />
         <Route element={<Navigate replace to="/" />} path="*" />
+        <Route element={<WomenPage />} path="/shop/women/view-all" />
+        </Route>
       </Routes>
     </BrowserRouter>
   </AppProvider>

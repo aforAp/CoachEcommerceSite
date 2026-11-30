@@ -24,28 +24,32 @@
   font-family: 'Helvetica Neue Italic';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica Neue Italic'), url('HelveticaNeueItalic.woff') format('woff');
+  src: local('Helvetica Neue Italic'), url('/helvetica-neue-55-webfont/HelveticaNeueItalic.woff') format('woff');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'Helvetica 35 Thin';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 35 Thin'), url('HelveticaNeue-Thin.woff') format('woff');
+  src: local('Helvetica 35 Thin'), url('/helvetica-neue-55-webfont/HelveticaNeue-Thin.woff') format('woff');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'Helvetica 37 Thin Condensed';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 37 Thin Condensed'), url('HelveticaNeue-ThinCond.woff') format('woff');
+  src: local('Helvetica 37 Thin Condensed'), url('/helvetica-neue-55-webfont/HelveticaNeue-ThinCond.woff') format('woff');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'Helvetica 37 Thin Condensed Oblique';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 37 Thin Condensed Oblique'), url('HelveticaNeue-ThinCondObl.woff') format('woff');
+  src: local('Helvetica 37 Thin Condensed Oblique'), url('/helvetica-neue-55-webfont/HelveticaNeue-ThinCondObl.woff') format('woff');
+  font-display: swap;
 }
 
 @font-face {
@@ -53,13 +57,15 @@
   font-style: normal;
   font-weight: normal;
   src: local('Helvetica 33 Thin Extended Oblique'), url('/helvetica-neue-55-webfont/HelveticaNeue-ThinExtObl.woff') format('woff');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'Helvetica 36 Thin Italic';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 36 Thin Italic'), url('HelveticaNeue-ThinItalic.woff') format('woff');
+  src: local('Helvetica 36 Thin Italic'), url('/helvetica-neue-55-webfont/HelveticaNeue-ThinItalic.woff') format('woff');
+  font-display: swap;
 }
 
 @font-face {
@@ -74,35 +80,48 @@
   font-family: 'Helvetica 27 Ultra Light Condensed';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 27 Ultra Light Condensed'), url('HelveticaNeue-UltraLigCond.woff') format('woff');
+  src: local('Helvetica 27 Ultra Light Condensed'), url('/helvetica-neue-55-webfont/HelveticaNeue-UltraLigCond.woff') format('woff');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'Helvetica 23 Ultra Light Extended';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 23 Ultra Light Extended'), url('HelveticaNeue-UltraLigExt.woff') format('woff');
+  src: local('Helvetica 23 Ultra Light Extended'), url('/helvetica-neue-55-webfont/HelveticaNeue-UltraLigExt.woff') format('woff');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'Helvetica 47 Light Condensed Oblique';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 47 Light Condensed Oblique'), url('HelveticaNeue-LightCondObl.woff') format('woff');
+  src: local('Helvetica 47 Light Condensed Oblique'), url('/helvetica-neue-55-webfont/HelveticaNeue-LightCondObl.woff') format('woff');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'Helvetica 43 Light Extended Oblique';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 43 Light Extended Oblique'), url('HelveticaNeue-LightExtObl.woff') format('woff');
+  src: local('Helvetica 43 Light Extended Oblique'), url('/helvetica-neue-55-webfont/HelveticaNeue-LightExtObl.woff') format('woff');
+  font-display: swap;
+}
+
+
+@font-face {
+  font-family: 'Helvetica 43 Light Extended Oblique';
+  font-style: normal;
+  font-weight: bold;
+  src: local('Helvetica 43 Light Extended Oblique'), url('/helvetica-neue-55-webfont/HelveticaNeue-LightExtObl.woff') format('woff');
+  font-display: swap;
 }
 
 @font-face {
   font-family: 'Helvetica 27 Ultra Light Condensed Oblique';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 27 Ultra Light Condensed Oblique'), url('HelveticaNeue-UltraLigCondObl.woff') format('woff');
+  src: local('Helvetica 27 Ultra Light Condensed Oblique'), url('/helvetica-neue-55-webfont/HelveticaNeue-UltraLigCondObl.woff') format('woff');
 }
 
 @font-face {
@@ -125,7 +144,7 @@
   font-family: 'Helvetica 85 Heavy';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 85 Heavy'), url('HelveticaNeue-Heavy.woff') format('woff');
+  src: local('Helvetica 85 Heavy'), url('/helvetica-neue-55-webfont/HelveticaNeue-Heavy.woff') format('woff');
   font-display: swap;
 }
 
@@ -133,7 +152,7 @@
   font-family: 'Helvetica 87 Heavy Condensed';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 87 Heavy Condensed'), url('HelveticaNeue-HeavyCond.woff') format('woff');
+  src: local('Helvetica 87 Heavy Condensed'), url('/helvetica-neue-55-webfont/HelveticaNeue-HeavyCond.woff') format('woff');
   font-display: swap;
 }
 
@@ -141,7 +160,7 @@
   font-family: 'Helvetica 107 Extra Black Condensed';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 107 Extra Black Condensed'), url('HelveticaNeue-ExtBlackCond.woff') format('woff');
+  src: local('Helvetica 107 Extra Black Condensed'), url('/helvetica-neue-55-webfont/HelveticaNeue-ExtBlackCond.woff') format('woff');
   font-display: swap;
 }
 
@@ -149,7 +168,7 @@
   font-family: 'Helvetica 57 Condensed';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 57 Condensed'), url('HelveticaNeue-Condensed.woff') format('woff');
+  src: local('Helvetica 57 Condensed'), url('/helvetica-neue-55-webfont/HelveticaNeue-Condensed.woff') format('woff');
   font-display: swap;
 }
 
@@ -159,14 +178,13 @@
   font-weight: normal;
   src: local('Helvetica 63 Medium Extended'), url('/helvetica-neue-55-webfont/HelveticaNeue-MediumExt.woff') format('woff');
   font-display: swap;
-  font-display: swap;
 }
 
 @font-face {
   font-family: 'Helvetica 55 Roman';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 55 Roman'), url('HelveticaNeue-Roman.woff') format('woff');
+  src: local('Helvetica 55 Roman'), url('/helvetica-neue-55-webfont/HelveticaNeue-Roman.woff') format('woff');
   font-display: swap;
 }
 
@@ -174,7 +192,7 @@
   font-family: 'Helvetica 83 Heavy Extended Oblique';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 83 Heavy Extended Oblique'), url('HelveticaNeue-HeavyExtObl.woff') format('woff');
+  src: local('Helvetica 83 Heavy Extended Oblique'), url('/helvetica-neue-55-webfont/HelveticaNeue-HeavyExtObl.woff') format('woff');
   font-display: swap;
 }
 
@@ -182,7 +200,7 @@
   font-family: 'Helvetica 87 Heavy Condensed Oblique';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 87 Heavy Condensed Oblique'), url('HelveticaNeue-HeavyCondObl.woff') format('woff');
+  src: local('Helvetica 87 Heavy Condensed Oblique'), url('/helvetica-neue-55-webfont/HelveticaNeue-HeavyCondObl.woff') format('woff');
   font-display: swap;
 }
 
@@ -190,7 +208,7 @@
   font-family: 'Helvetica 53 Extended Oblique';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 53 Extended Oblique'), url('HelveticaNeue-ExtendedObl.woff') format('woff');
+  src: local('Helvetica 53 Extended Oblique'), url('/helvetica-neue-55-webfont/HelveticaNeue-ExtendedObl.woff') format('woff');
   font-display: swap;
 }
 
@@ -198,7 +216,7 @@
   font-family: 'Helvetica 53 Extended Oblique';
   font-style: normal;
   font-weight: 700;
-  src: local('Helvetica 53 Extended Oblique'), url('HelveticaNeue-ExtendedObl.woff') format('woff');
+  src: local('Helvetica 53 Extended Oblique'), url('/helvetica-neue-55-webfont/HelveticaNeue-ExtendedObl.woff') format('woff');
   font-display: swap;
 }
 
@@ -206,7 +224,7 @@
   font-family: 'Helvetica 107 Extra Black Condensed Oblique';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 107 Extra Black Condensed Oblique'), url('HelveticaNeue-ExtBlackCondObl.woff') format('woff');
+  src: local('Helvetica 107 Extra Black Condensed Oblique'), url('/helvetica-neue-55-webfont/HelveticaNeue-ExtBlackCondObl.woff') format('woff');
   font-display: swap;
 }
 
@@ -214,7 +232,7 @@
   font-family: 'Helvetica 57 Condensed Oblique';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 57 Condensed Oblique'), url('HelveticaNeue-CondensedObl.woff') format('woff');
+  src: local('Helvetica 57 Condensed Oblique'), url('/helvetica-neue-55-webfont/HelveticaNeue-CondensedObl.woff') format('woff');
   font-display: swap;
 }
 
@@ -222,7 +240,7 @@
   font-family: 'Helvetica 86 Heavy Italic';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 86 Heavy Italic'), url('HelveticaNeue-HeavyItalic.woff') format('woff');
+  src: local('Helvetica 86 Heavy Italic'), url('/helvetica-neue-55-webfont/HelveticaNeue-HeavyItalic.woff') format('woff');
   font-display: swap;
 }
 
@@ -230,7 +248,7 @@
   font-family: 'Helvetica 63 Medium Extended Oblique';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 63 Medium Extended Oblique'), url('HelveticaNeue-MediumExtObl.woff') format('woff');
+  src: local('Helvetica 63 Medium Extended Oblique'), url('/helvetica-neue-55-webfont/HelveticaNeue-MediumExtObl.woff') format('woff');
   font-display: swap;
 }
 
@@ -246,7 +264,7 @@
   font-family: 'Helvetica 73 Bold Extended Oblique';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 73 Bold Extended Oblique'), url('HelveticaNeue-BoldExtObl.woff') format('woff');
+  src: local('Helvetica 73 Bold Extended Oblique'), url('/helvetica-neue-55-webfont/HelveticaNeue-BoldExtObl.woff') format('woff');
   font-display: swap;
 }
 
@@ -254,7 +272,7 @@
   font-family: 'Helvetica 77 Bold Condensed Oblique';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 77 Bold Condensed Oblique'), url('HelveticaNeue-BoldCondObl.woff') format('woff');
+  src: local('Helvetica 77 Bold Condensed Oblique'), url('/helvetica-neue-55-webfont/HelveticaNeue-BoldCondObl.woff') format('woff');
   font-display: swap;
 }
 
@@ -262,7 +280,7 @@
   font-family: 'Helvetica 93 Black Extended';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 93 Black Extended'), url('HelveticaNeue-BlackExt.woff') format('woff');
+  src: local('Helvetica 93 Black Extended'), url('/helvetica-neue-55-webfont/HelveticaNeue-BlackExt.woff') format('woff');
   font-display: swap;
 }
 
@@ -270,7 +288,7 @@
   font-family: 'Helvetica 95 Black';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 95 Black'), url('HelveticaNeue-Black.woff') format('woff');
+  src: local('Helvetica 95 Black'), url('/helvetica-neue-55-webfont/HelveticaNeue-Black.woff') format('woff');
   font-display: swap;
 }
 
@@ -278,7 +296,7 @@
   font-family: 'Helvetica 93 Black Extended Oblique';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 93 Black Extended Oblique'), url('HelveticaNeue-BlackExtObl.woff') format('woff');
+  src: local('Helvetica 93 Black Extended Oblique'), url('/helvetica-neue-55-webfont/HelveticaNeue-BlackExtObl.woff') format('woff');
   font-display: swap;
 }
 
@@ -286,7 +304,7 @@
   font-family: 'Helvetica Neue UltraLight';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica Neue UltraLight'), url('HelveticaNeueUltraLight.woff') format('woff');
+  src: local('Helvetica Neue UltraLight'), url('/helvetica-neue-55-webfont/HelveticaNeueUltraLight.woff') format('woff');
   font-display: swap;
 }
 
@@ -294,7 +312,7 @@
   font-family: 'Helvetica Neue UltraLight Italic';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica Neue UltraLight Italic'), url('HelveticaNeueUltraLightItal.woff') format('woff');
+  src: local('Helvetica Neue UltraLight Italic'), url('/helvetica-neue-55-webfont/HelveticaNeueUltraLightItal.woff') format('woff');
   font-display: swap;
 }
 
@@ -302,7 +320,7 @@
   font-family: 'Helvetica 45 Light';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 45 Light'), url('HelveticaNeue-Light.woff') format('woff');
+  src: local('Helvetica 45 Light'), url('/helvetica-neue-55-webfont/HelveticaNeue-Light.woff') format('woff');
   font-display: swap;
 }
 
@@ -310,23 +328,16 @@
   font-family: 'Helvetica Neue Light';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica Neue Light'), url('HelveticaNeueLight.woff') format('woff');
+  src: local('Helvetica Neue Light'), url('/helvetica-neue-55-webfont/HelveticaNeueLight.woff') format('woff');
   font-display: swap;
 }
 
-@font-face {
-  font-family: 'Helvetica 47 Light Condensed';
-  font-style: normal;
-  font-weight: normal;
-  src: local('Helvetica 47 Light Condensed'), url('helvetica-47-light-condensed-587ebd7b5a6f6.woff') format('woff');
-  font-display: swap;
-}
 
 @font-face {
   font-family: 'Helvetica Neue Light Italic';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica Neue Light Italic'), url('HelveticaNeueLightItalic.woff') format('woff');
+  src: local('Helvetica Neue Light Italic'), url('/helvetica-neue-55-webfont/HelveticaNeueLightItalic.woff') format('woff');
   font-display: swap;
 }
 
@@ -334,7 +345,7 @@
   font-family: 'Helvetica 46 Light Italic';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 46 Light Italic'), url('helvetica-46-light-italic-587ebdb0ea724.woff') format('woff');
+  src: local('Helvetica 46 Light Italic'), url('/helvetica-neue-55-webfont/helvetica-46-light-italic-587ebdb0ea724.woff') format('woff');
   font-display: swap;
 }
 
@@ -342,7 +353,7 @@
   font-family: 'Helvetica Neue Medium';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica Neue Medium'), url('HelveticaNeueMedium.woff') format('woff');
+  src: local('Helvetica Neue Medium'), url('/helvetica-neue-55-webfont/HelveticaNeueMedium.woff') format('woff');
   font-display: swap;
 }
 
@@ -350,7 +361,7 @@
   font-family: 'Helvetica 67 Medium Condensed';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 67 Medium Condensed'), url('HelveticaNeue-MediumCond.woff') format('woff');
+  src: local('Helvetica 67 Medium Condensed'), url('/helvetica-neue-55-webfont/HelveticaNeue-MediumCond.woff') format('woff');
   font-display: swap;
 }
 
@@ -358,7 +369,7 @@
   font-family: 'Helvetica 65 Medium';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 65 Medium'), url('HelveticaNeue-Medium.woff') format('woff');
+  src: local('Helvetica 65 Medium'), url('/helvetica-neue-55-webfont/HelveticaNeue-Medium.woff') format('woff');
   font-display: swap;
 }
 
@@ -366,7 +377,7 @@
   font-family: 'Helvetica 67 Medium Condensed Oblique';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 67 Medium Condensed Oblique'), url('HelveticaNeue-MediumCondObl.woff') format('woff');
+  src: local('Helvetica 67 Medium Condensed Oblique'), url('/helvetica-neue-55-webfont/HelveticaNeue-MediumCondObl.woff') format('woff');
   font-display: swap;
 }
 
@@ -374,7 +385,7 @@
   font-family: 'Helvetica Neue Bold';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica Neue Bold'), url('HelveticaNeueBold.woff') format('woff');
+  src: local('Helvetica Neue Bold'), url('/helvetica-neue-55-webfont/HelveticaNeueBold.woff') format('woff');
   font-display: swap;
 }
 
@@ -382,7 +393,7 @@
   font-family: 'Helvetica Neue Condensed Bold';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica Neue Condensed Bold'), url('HelveticaNeueCondensedBold.woff') format('woff');
+  src: local('Helvetica Neue Condensed Bold'), url('/helvetica-neue-55-webfont/HelveticaNeueCondensedBold.woff') format('woff');
   font-display: swap;
 }
 
@@ -390,7 +401,7 @@
   font-family: 'Helvetica 75 Bold Outline';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 75 Bold Outline'), url('helvetica-75-bold-outline-587ebe00b76ba.woff') format('woff');
+  src: local('Helvetica 75 Bold Outline'), url('/helvetica-neue-55-webfont/helvetica-75-bold-outline-587ebe00b76ba.woff') format('woff');
   font-display: swap;
 }
 
@@ -398,7 +409,7 @@
   font-family: 'Helvetica Neue Bold Italic';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica Neue Bold Italic'), url('HelveticaNeueBoldItalic.woff') format('woff');
+  src: local('Helvetica Neue Bold Italic'), url('/helvetica-neue-55-webfont/HelveticaNeueBoldItalic.woff') format('woff');
   font-display: swap;
 }
 
@@ -406,7 +417,7 @@
   font-family: 'Helvetica 97 Black Condensed';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 97 Black Condensed'), url('HelveticaNeue-BlackCond.woff') format('woff');
+  src: local('Helvetica 97 Black Condensed'), url('/helvetica-neue-55-webfont/HelveticaNeue-BlackCond.woff') format('woff');
   font-display: swap;
 }
 
@@ -414,7 +425,7 @@
   font-family: 'Helvetica Neue Condensed Black';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica Neue Condensed Black'), url('HelveticaNeueCondensedBlack.woff') format('woff');
+  src: local('Helvetica Neue Condensed Black'), url('/helvetica-neue-55-webfont/HelveticaNeueCondensedBlack.woff') format('woff');
   font-display: swap;
 }
 
@@ -422,7 +433,7 @@
   font-family: 'Helvetica 97 Black Condensed Oblique';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 97 Black Condensed Oblique'), url('HelveticaNeue-BlackCondObl.woff') format('woff');
+  src: local('Helvetica 97 Black Condensed Oblique'), url('/helvetica-neue-55-webfont/HelveticaNeue-BlackCondObl.woff') format('woff');
   font-display: swap;
 }
 
@@ -430,7 +441,7 @@
   font-family: 'Helvetica 96 Black Italic';
   font-style: normal;
   font-weight: normal;
-  src: local('Helvetica 96 Black Italic'), url('HelveticaBlkIt.woff') format('woff');
+  src: local('Helvetica 96 Black Italic'), url('/helvetica-neue-55-webfont/HelveticaBlkIt.woff') format('woff');
   font-display: swap;
 }
 
@@ -438,11 +449,18 @@
   --font-fraunces: "Fraunces", serif;
   --font-helvetica-63: "Helvetica 63 Medium Extended", sans-serif;
   --font-helvetica-33: "Helvetica 63 Medium Extended", sans-serif;
+  --font-helvetica-19: "Helvetica 33 Thin Extended Oblique", sans-serif;
+  --font-helvetica-43: "Helvetica 43 Light Extended", sans-serif;
   --font-helvetica-43: "Helvetica 43 Light Extended", sans-serif;
   --font-helvetica-53: "Helvetica 53 Extended", sans-serif;
   --font-helvetica-53-heavy: "Helvetica 53 Extended", sans-serif;
   --font-helvetica-83 :"Helvetica 83 Heavy Extended", sans-serif;
   --font-helvetica-73: "Helvetica 73 Bold Extended", sans-serif;
+  --font-helvetica-27: "Helvetica 27 Ultra Light Condensed Oblique", sans-serif;
+  --font-helvetica-light-condensed: "Helvetica 47 Light Condensed", sans-serif;
+  --font-helvetica-light-condensed-oblique: "Helvetica 47 Light Condensed Oblique", sans-serif;
+  --font-helvetica-nuva-light: "Helvetica Neue Light", sans-serif;
+  --font-helvetica-consended-black: "Helvetica Neue Condensed Black", sans-serif;
   --font-weight-light: 600;
   --font-weight-medium: 650;
   --font-inter: "Inter", serif;
@@ -505,6 +523,9 @@
   --font-helvetica-53-heavy: "Helvetica 53 Extended", sans-serif;
   --font-helvetica-83 :"Helvetica 83 Heavy Extended", sans-serif;
   --font-helvetica-73: "Helvetica 73 Bold Extended", sans-serif;
+  --font-helvetica-27: "Helvetica 27 Ultra Light Condensed Oblique", sans-serif;
+  --font-helvetica-light-condensed: "Helvetica 47 Light Condensed", sans-serif;
+  --font-helvetica-light-condensed-oblique: "Helvetica 47 Light Condensed Oblique", sans-serif;
   --font-weight-light: 600;
   --font-weight-medium: 650;
   --font-inter: "Inter", serif;
