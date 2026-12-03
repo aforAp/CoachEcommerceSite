@@ -21,10 +21,26 @@ const WomenPageLoader = () => {
           </div>
     <div className='mt-10' />
     <div className='flex basis-1/4 gap-4 mx-10'>
+    <div className='flex flex-col gap-2'>
       <Skeleton className='w-70 h-80' />
+      <Skeleton className='w-70 h-4' />
+      <Skeleton className='w-70 h-4' />
+    </div>
+      <div className='flex flex-col gap-2'>
       <Skeleton className='w-70 h-80' />
-      {width > 500 && <Skeleton className='w-70 h-80' />}
-      {width > 500 && <Skeleton className='w-70 h-80' />}
+      <Skeleton className='w-70 h-4' />
+      <Skeleton className='w-70 h-4' />
+    </div>
+      {width > 500 && <div className='flex flex-col gap-2'>
+      <Skeleton className='w-70 h-80' />
+      <Skeleton className='w-70 h-4' />
+      <Skeleton className='w-70 h-4' />
+    </div>}
+      {width > 500 && <div className='flex flex-col gap-2'>
+      <Skeleton className='w-70 h-80' />
+      <Skeleton className='w-70 h-4' />
+      <Skeleton className='w-70 h-4' />
+    </div>}
     </div>
     </div>
   )

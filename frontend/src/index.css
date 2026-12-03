@@ -108,7 +108,6 @@
   font-display: swap;
 }
 
-
 @font-face {
   font-family: 'Helvetica 43 Light Extended Oblique';
   font-style: normal;
@@ -332,7 +331,6 @@
   font-display: swap;
 }
 
-
 @font-face {
   font-family: 'Helvetica Neue Light Italic';
   font-style: normal;
@@ -449,6 +447,10 @@
   --font-fraunces: "Fraunces", serif;
   --font-helvetica-63: "Helvetica 63 Medium Extended", sans-serif;
   --font-helvetica-33: "Helvetica 63 Medium Extended", sans-serif;
+  --font-helvetica-35: "Helvetica 35 Thin", sans-serif;
+  --font-helvetica-37: "Helvetica 37 Thin Condensed", sans-serif;
+  --font-helvetica-37-oblique: "Helvetica 37 Thin Condensed Oblique", sans-serif;
+  --font-helvetica-33-oblique: "Helvetica 33 Thin Extended Oblique", sans-serif;
   --font-helvetica-19: "Helvetica 33 Thin Extended Oblique", sans-serif;
   --font-helvetica-43: "Helvetica 43 Light Extended", sans-serif;
   --font-helvetica-43: "Helvetica 43 Light Extended", sans-serif;
@@ -466,6 +468,7 @@
   --font-inter: "Inter", serif;
   --font-xmind: "Xmind", serif;
   --font-roboto: "Roboto", serif;
+  --breakpoint-xsx: 150px;
 }
 
 @layer utilities {

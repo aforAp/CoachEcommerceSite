@@ -58,21 +58,27 @@ const data = [
 const SuperFooter = () => {
     const now = new Date();
   return (
-    <div>
-    <div className='flex flex-row md:flex-col border-t-1 border-neutral-300 tracking-widest bg-neutral-50 px-6 py-4 text-neutral-950'>
-      {data.map((data) => (
-        <div className='flex flex-col md:flex-row justify-center gap-3 md:gap-8 font-helvetica-43 text-[10px]'>
-        {data.map((data1, index) => (
-           <Link key={index} to={data1.href} className='mt-3'>{data1.name}</Link> 
-        ))}
+      <div className="w-full border-t border-neutral-300 bg-neutral-50 px-6 py-4 text-neutral-950">
+        <div className="flex flex-col justify-center gap-3 tracking-widest md:flex-row md:flex-wrap md:gap-x-8">
+          {data.map((group, groupIndex) => (
+            <nav
+              key={groupIndex}
+              aria-label={groupIndex === 0 ? "Policies" : "More information"}
+              className="flex flex-wrap justify-center gap-x-4 gap-y-2 font-helvetica-43 text-[10px]"
+            >
+              {group.map((item) => (
+                <Link key={item.href} to={item.href}>
+                  {item.name}
+                </Link>
+              ))}
+            </nav>
+          ))}
         </div>
-))}
-    </div>
-    <div>
-
-<span className='flex justify-center font-helvetica-43 text-[10px] uppercase mt-4'><CircleLetterC className='size-[9px] mt-[2px] mr-1'/>{now.getFullYear()}{" "}coach . All rights reserved.</span>
-</div>
-  </div>
+        <span className="mt-4 flex justify-center font-helvetica-43 text-[10px] uppercase">
+          <CircleLetterC className="mr-1 mt-[2px] size-[9px]" />
+          {now.getFullYear()} coach. All rights reserved.
+        </span>
+      </div>
   )
 }
 

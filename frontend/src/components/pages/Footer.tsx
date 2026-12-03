@@ -71,14 +71,14 @@ const socialLinks = [
 ]
 
 const Footer = () => (
-  <footer className="border-t border-neutral-300 bg-neutral-50 px-6 py-8 text-neutral-950 md:px-8">
-    <div className="grid grid-cols-2 gap-x-6 gap-y-10 md:grid-cols-3 lg:grid-cols-[repeat(5,minmax(0,1fr))_minmax(20rem,2.5fr)]">
+  <footer className="w-full border-t border-neutral-300 bg-neutral-50 px-6 py-6 text-neutral-950 md:px-8">
+    <div className="grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-3 lg:grid-cols-[repeat(5,minmax(0,1fr))_minmax(20rem,2.5fr)]">
       {footerSections.map((section) => (
         <nav key={section.title} aria-label={section.title}>
-          <h2 className="mb-6 font-helvetica-33 text-xs uppercase leading-tight tracking-wide">
+          <h2 className="mb-4 font-helvetica-33 text-xs uppercase leading-tight tracking-wide">
             {section.title}
           </h2>
-          <ul className="space-y-4 font-serif text-[12px] leading-relaxed">
+          <ul className="space-y-2 font-serif text-[12px] leading-relaxed">
             {section.links.map((link) => (
               <li key={link}>{link}</li>
             ))}

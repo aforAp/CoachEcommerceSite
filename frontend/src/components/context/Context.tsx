@@ -3,7 +3,9 @@ import {
   useContext,
   useEffect,
   useState,
+  type Dispatch,
   type PropsWithChildren,
+  type SetStateAction,
 } from "react"
 import { saveSelectedCountry } from "../country"
 import type { CountryCode } from "../country"
@@ -12,6 +14,8 @@ type AppContextValue = {
   selectedCountry: CountryCode
   setSelectedCountry: (country: CountryCode) => void
   width: number
+  filterList: string[]
+  setIsFilterList: Dispatch<SetStateAction<string[]>>
 }
 
 const AppContext = createContext<AppContextValue | undefined>(undefined)
@@ -20,10 +24,11 @@ export const AppProvider = ({ children }: PropsWithChildren) => {
   const [selectedCountry, setSelectedCountryState] =
     useState<CountryCode>();
     const [width, setWidth] = useState<number>(window.innerWidth);
-
+    const [filterList, setIsFilterList] = useState<string[]>([]);
     useEffect(() => {
          function SetWidth() {
             setWidth(window.innerWidth);
+            console.log("Width updated:", window.innerWidth);
          }
          SetWidth();
           window.addEventListener("resize", SetWidth);
@@ -38,7 +43,7 @@ export const AppProvider = ({ children }: PropsWithChildren) => {
   }
 
   return (
-    <AppContext.Provider value={{ selectedCountry, setSelectedCountry, width }}>
+    <AppContext.Provider value={{ selectedCountry, setSelectedCountry, width, filterList, setIsFilterList }}>
       {children}
     </AppContext.Provider>
   )

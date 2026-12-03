@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react"
-import { BrowserRouter, Navigate, Outlet, Route, Routes } from "react-router-dom"
+import { BrowserRouter, Navigate, Outlet, Route, Routes, useLocation } from "react-router-dom"
 import NavBar from "./components/NavBar"
 import SearchBar from "./components/SearchBar"
 import CountrySelectorPage from "./components/pages/CountrySelectorPage"
@@ -9,9 +9,11 @@ import SuperFooter from "./components/pages/SuperFooter"
 import WomenPage from "./components/productPages/WomenPage"
 import HomePages from "./components/pages/HomePage"
 const HomePage = () => {
+  const { pathname } = useLocation()
   const [mainScrollTop, setMainScrollTop] = useState(0)
   const [menuScrollTop, setMenuScrollTop] = useState(0)
   const isBrandNavHidden = mainScrollTop > 8 || menuScrollTop > 8
+  const hasCatalogFooter = pathname.startsWith("/shop/women")
 
   useEffect(() => {
     const handleScroll = () => setMainScrollTop(window.scrollY)
@@ -22,7 +24,7 @@ const HomePage = () => {
   }, [])
 
   return (
-    <div className="relative min-h-screen">
+    <div className="relative flex min-h-dvh flex-col">
       <div
         aria-hidden={isBrandNavHidden}
         className={`overflow-hidden transition-[max-height,opacity] duration-300 ${
@@ -40,9 +42,15 @@ const HomePage = () => {
         isBrandNavHidden={isBrandNavHidden}
         onMenuScroll={setMenuScrollTop}
       />
-      <Outlet />
-      <Footer />
-      <SuperFooter />
+      <main className="w-full flex-1">
+        <Outlet />
+      </main>
+      {!hasCatalogFooter && (
+        <>
+          <Footer />
+          <SuperFooter />
+        </>
+      )}
     </div>
   )
 }
